@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>META IT SCHOOL — Andijondagi Zamonaviy IT Akademiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-mode">
+
+  <!-- LOADING SCREEN -->
+  <div id="pageLoader" class="page-loader">
+    <div class="loader-badge">
+      <span class="meta-main">META</span>
+      <span class="meta-sub">it school</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <!-- Left Logo -->
+      <a href="#home" class="brand">
+        <div class="logo-circle">
+          <img src="images/meta-logo.png" alt="META IT SCHOOL" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="logo-fallback">
+            <span class="l-top">META</span>
+            <span class="l-bot">it school</span>
+          </div>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">META IT SCHOOL</span>
+          <span class="brand-city" data-i18n="nav_city">Andijon IT Akademiyasi</span>
+        </div>
+      </a>
+
+      <!-- Center Menu -->
+      <nav id="navMenu" class="nav-menu">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#courses" class="nav-link" data-i18n="nav_courses">Kurslar</a>
+        <a href="#mentors" class="nav-link" data-i18n="nav_mentors">Mentorlar</a>
+        <a href="#results" class="nav-link" data-i18n="nav_results">Natijalar</a>
+        <a href="#gallery" class="nav-link" data-i18n="nav_gallery">Galereya</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="icon-control" title="Tun/Kun rejimi" aria-label="Theme Toggle">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <!-- Language Switcher -->
+        <div class="lang-dropdown">
+          <button id="langBtn" class="lang-btn">
+            <span id="currentLangLabel">UZ</span>
+            <span class="chevron">▾</span>
+          </button>
+          <div id="langMenu" class="dropdown-card hidden">
+            <button class="lang-option active" data-lang="uz">🇺🇿 O‘zbekcha (UZ)</button>
+            <button class="lang-option" data-lang="ru">🇷🇺 Русский (RU)</button>
+            <button class="lang-option" data-lang="en">🇬🇧 English (EN)</button>
+          </div>
+        </div>
+
+        <!-- Register CTA -->
+        <button class="btn btn-primary btn-sm open-register-btn" data-i18n="nav_register">
+          Ro‘yxatdan o‘tish
+        </button>
+
+        <!-- Three Dots Extra Menu -->
+        <div class="dots-dropdown">
+          <button id="dotsBtn" class="icon-control" title="Qo‘shimcha menyu" aria-label="More options">
+            ⋮
+          </button>
+          <div id="dotsMenu" class="dropdown-card dots-card hidden">
+            <a href="#faq" class="dot-item" data-i18n="dot_faq">❓ Ko‘p beriladigan savollar</a>
+            <button class="dot-item open-consult-btn" data-i18n="dot_consult">💬 Bepul maslahat olish</button>
+            <a href="tel:+998941544488" class="dot-item">📞 +998 94 154-44-88</a>
+            <a href="https://t.me/metaitschool_admin" target="_blank" rel="noopener" class="dot-item" data-i18n="dot_admin">✈️ Administrator (Telegram)</a>
+            <a href="https://instagram.com/metaitschool" target="_blank" rel="noopener" class="dot-item">📸 Instagram sahifa</a>
+          </div>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+
+    <div class="container hero-grid">
+      <!-- Left Content -->
+      <div class="hero-content reveal">
+        <div class="hero-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_badge">Andijon • 7–19 yoshli o‘quvchilar uchun</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero_title_1">KELAJAK KASBLARINI</span>
+          <span class="highlight-blue" data-i18n="hero_title_blue">BUGUNDAN</span>
+          <span data-i18n="hero_title_2">EGALLANG!</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero_desc">
+          Andijondagi eng innovatsion IT markazda dasturlash va robototexnika olamini kashf eting!
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#courses" class="btn btn-primary btn-lg">
+            <span data-i18n="btn_view_courses">Kurslarni ko‘rish</span>
+            <span class="arrow">→</span>
+          </a>
+          <button class="btn btn-outline btn-lg open-consult-btn">
+            <span>💬</span>
+            <span data-i18n="btn_free_consult">Bepul maslahat olish</span>
+          </button>
+        </div>
+
+        <!-- Mini Tech Badges -->
+        <div class="hero-tech-strip">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">AI & Robotics</span>
+        </div>
+      </div>
+
+      <!-- Right 3D Cartoon / Vector Composition -->
+      <div class="hero-visual reveal">
+        <div class="hero-illustration-frame">
+          <!-- Main 3D Illustration Image with Embedded Vector Fallback -->
+          <img
+            src="images/meta-hero.jpg"
+            alt="META IT SCHOOL 3D Illustration"
+            class="hero-main-img"
+            onerror="this.style.display='none'; document.getElementById('heroVectorScene').style.display='block';"
+          />
+
+          <!-- Rich 3D Cartoon Style Vector Scene (if images/meta-hero.jpg is missing) -->
+          <div id="heroVectorScene" class="hero-vector-scene">
+            <div class="neon-arch"></div>
+            <div class="scene-header-sign">META IT SCHOOL</div>
+
+            <!-- Lab & Mentor Background Layer -->
+            <div class="lab-backdrop">
+              <div class="mentor-board">
+                <div class="code-lines">
+                  <span>&lt;html&gt;</span>
+                  <span>def ai_future():</span>
+                  <span>console.log("META");</span>
+                </div>
+              </div>
+              <div class="lab-students-badge">
+                <span>👨‍🏫 Mentor & IT Lab</span>
+              </div>
+            </div>
+
+            <!-- Floating Code Orbs -->
+            <div class="floating-badge fb-html">HTML</div>
+            <div class="floating-badge fb-css">CSS</div>
+            <div class="floating-badge fb-js">JS</div>
+            <div class="floating-badge fb-py">Python</div>
+
+            <!-- Center 3D Student Girl Character Card -->
+            <div class="student-center-card">
+              <svg viewBox="0 0 260 220" class="cartoon-svg" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0866FF"/>
+                    <stop offset="100%" stop-color="#00C6FF"/>
+                  </linearGradient>
+                  <linearGradient id="laptopGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="100%" stop-color="#D8E8FF"/>
+                  </linearGradient>
+                </defs>
+                <rect x="10" y="10" width="240" height="200" rx="28" fill="url(#bgCard)" opacity="0.16"/>
+                <!-- Desk -->
+                <rect x="25" y="165" width="210" height="16" rx="8" fill="#10275B"/>
+                <!-- 3D Cartoon Girl Avatar -->
+                <circle cx="130" cy="74" r="30" fill="#FFD6B8"/>
+                <path d="M98 72 C98 38, 162 38, 162 72 C165 95, 155 110, 150 105 C150 82, 110 82, 110 105 C105 110, 95 95, 98 72 Z" fill="#10275B"/>
+                <circle cx="120" cy="74" r="3.5" fill="#10275B"/>
+                <circle cx="140" cy="74" r="3.5" fill="#10275B"/>
+                <path d="M123 85 Q130 92 137 85" stroke="#0866FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <!-- Hoodie -->
+                <path d="M88 145 C88 112, 172 112, 172 145 Z" fill="#0866FF"/>
+                <!-- Laptop -->
+                <rect x="82" y="116" width="96" height="52" rx="10" fill="url(#laptopGrad)" stroke="#0866FF" stroke-width="3"/>
+                <circle cx="130" cy="142" r="13" fill="#0866FF"/>
+                <text x="130" y="145" text-anchor="middle" fill="#FFF" font-size="8" font-weight="800">META</text>
+              </svg>
+            </div>
+
+            <!-- Bottom Desk & Academy Props Strip -->
+            <div class="bottom-props-bar">
+              <div class="prop-item" title="META IT SCHOOL Binosi">
+                <span class="prop-icon">🏢</span>
+                <span>META Building</span>
+              </div>
+              <div class="prop-item" title="Python Kitobi">
+                <span class="prop-icon">📘</span>
+                <span>Python Book</span>
+              </div>
+              <div class="prop-item" title="JavaScript Kitobi">
+                <span class="prop-icon">📙</span>
+                <span>JS Book</span>
+              </div>
+              <div class="prop-item" title="META Noutbuk">
+                <span class="prop-icon">💻</span>
+                <span>META Laptop</span>
+              </div>
+              <div class="prop-item" title="META Termos va Ruchkalar">
+                <span class="prop-icon">🥤✒️</span>
+                <span>Thermos & Pens</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STATISTICS CARDS BELOW HERO -->
+    <div class="container stats-wrapper">
+      <div class="stats-grid">
+        <div class="stat-card glass-card reveal">
+          <div class="stat-icon">🎓</div>
+          <div class="stat-content">
+            <div class="stat-number"><span class="counter" data-target="3500">0</span>+</div>
+            <div class="stat-label" data-i18n="stat_grads">Bitiruvchilar</div>
+          </div>
+        </div>
+
+        <div class="stat-card glass-card reveal">
+          <div class="stat-icon">💼</div>
+          <div class="stat-content">
+            <div class="stat-number"><span class="counter" data-target="8">0</span>–10 <span data-i18n="stat_years">yil</span></div>
+            <div class="stat-label" data-i18n="stat_exp">Mentorlar tajribasi</div>
+          </div>
+        </div>
+
+        <div class="stat-card glass-card reveal">
+          <div class="stat-icon">🚀</div>
+          <div class="stat-content">
+            <div class="stat-number"><span class="counter" data-target="7">0</span>–19 <span data-i18n="stat_age_unit">yosh</span></div>
+            <div class="stat-label" data-i18n="stat_age">O‘quvchilar yoshi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="about_tag">BIZ HAQIMIZDA</span>
+        <h2 class="section-title" data-i18n="about_title">META IT SCHOOL — ANDIJONDAGI ENG YIRIK IT MARKAZ</h2>
+        <p class="section-desc" data-i18n="about_sub">
+          Zamonaviy texnologiyalar, kuchli mentorlar jamoasi va amaliy ta’lim orqali yoshlarni xalqaro IT bozoriga tayyorlaymiz.
+        </p>
+      </div>
+
+      <div class="about-layout">
+        <!-- Left 3D Classroom Illustration -->
+        <div class="about-visual reveal">
+          <div class="illustration-box">
+            <img
+              src="images/meta-classroom.jpg"
+              alt="META IT SCHOOL Lab"
+              class="about-img"
+              onerror="this.style.display='none'; document.getElementById('classroomVector').style.display='flex';"
+            />
+            <div id="classroomVector" class="vector-classroom-fallback">
+              <div class="vc-badge">3D IT LABORATORY</div>
+              <div class="vc-screen">
+                <div class="vc-code">&lt;META_IT_LAB /&gt;</div>
+                <div class="vc-avatars">👩‍💻 👨‍💻 🧑‍💻 👩‍💻</div>
+              </div>
+              <p>Zamonaviy kompyuter xonalari va amaliy laboratoriya</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Feature Cards -->
+        <div class="about-cards-grid reveal">
+          <div class="feature-card">
+            <div class="f-icon">🏛️</div>
+            <div>
+              <h4 data-i18n="ab_1_t">Andijondagi yirik IT markaz</h4>
+              <p data-i18n="ab_1_d">Shahar markazida joylashgan qulay va shinam o‘quv binosi.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon">👨‍🏫</div>
+            <div>
+              <h4 data-i18n="ab_2_t">8–10 yillik tajribaga ega mentorlar</h4>
+              <p data-i18n="ab_2_d">Real loyihalarda ishlagan kuchli dasturchi ustozlar.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon">🌍</div>
+            <div>
+              <h4 data-i18n="ab_3_t">3500+ bitiruvchilar va xalqaro natijalar</h4>
+              <p data-i18n="ab_3_d">Bitiruvchilarimiz orasida chet el IT kompaniyalarida ishlayotgan yoshlar bor.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon">🖥️</div>
+            <div>
+              <h4 data-i18n="ab_4_t">Zamonaviy kompyuter xonalari</h4>
+              <p data-i18n="ab_4_d">Har bir o‘quvchi uchun tezkor kompyuter va yuqori tezlikdagi internet.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon">⚡</div>
+            <div>
+              <h4 data-i18n="ab_5_t">Amaliy mashg‘ulotlar va zamonaviy metodika</h4>
+              <p data-i18n="ab_5_d">80% amaliyot, real loyihalar va gamifikatsiya asosidagi darslar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES SECTION -->
+  <section id="courses" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="courses_tag">YO‘NALISHLAR</span>
+        <h2 class="section-title" data-i18n="courses_title">ZAMONAVIY IT KURSLARIMIZ</h2>
+        <p class="section-desc" data-i18n="courses_sub">7–19 yosh oralig‘idagi o‘quvchilar uchun maxsus moslashtirilgan o‘quv dasturlari</p>
+      </div>
+
+      <div id="coursesGrid" class="courses-grid"></div>
+    </div>
+  </section>
+
+  <!-- MENTORS SECTION (CAROUSEL) -->
+  <section id="mentors" class="section">
+    <div class="container">
+      <div class="section-header-row reveal">
+        <div>
+          <span class="section-tag" data-i18n="mentors_tag">JAMOAMIZ</span>
+          <h2 class="section-title" data-i18n="mentors_title">TAJRIBALI MENTORLARIMIZ</h2>
+          <p class="section-note" data-i18n="mentors_sample_note">* Quyida akademiya mentorlarining namunaviy profillari keltirilgan</p>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-arrow" data-carousel="mentorsTrack" data-dir="-1" aria-label="Previous">←</button>
+          <button class="carousel-arrow" data-carousel="mentorsTrack" data-dir="1" aria-label="Next">→</button>
+        </div>
+      </div>
+
+      <div class="carousel-viewport" data-auto="true">
+        <div id="mentorsTrack" class="carousel-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS & ALUMNI SECTION (CAROUSEL) -->
+  <section id="results" class="section section-alt">
+    <div class="container">
+      <div class="section-header-row reveal">
+        <div>
+          <span class="section-tag" data-i18n="results_tag">NATIJALAR</span>
+          <h2 class="section-title" data-i18n="results_title">3500+ BITIRUVCHILAR VA O‘QUVCHILAR LOYIHALARI</h2>
+          <p class="section-desc" data-i18n="results_sub">Xalqaro IT kompaniyalarga ishga kirgan bitiruvchilarimiz va o‘quvchilarimizning muvaffaqiyat hikoyalari (namunaviy)</p>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-arrow" data-carousel="resultsTrack" data-dir="-1" aria-label="Previous">←</button>
+          <button class="carousel-arrow" data-carousel="resultsTrack" data-dir="1" aria-label="Next">→</button>
+        </div>
+      </div>
+
+      <div class="carousel-viewport" data-auto="true">
+        <div id="resultsTrack" class="carousel-track"></div>
+      </div>
+
+      <!-- Student Projects Carousel -->
+      <div class="sub-carousel-block reveal">
+        <div class="sub-header">
+          <h3 data-i18n="projects_title">O‘quvchilar yaratgan IT loyihalar</h3>
+          <div class="carousel-controls">
+            <button class="carousel-arrow" data-carousel="projectsTrack" data-dir="-1">←</button>
+            <button class="carousel-arrow" data-carousel="projectsTrack" data-dir="1">→</button>
+          </div>
+        </div>
+        <div class="carousel-viewport" data-auto="true">
+          <div id="projectsTrack" class="carousel-track"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-header-row reveal">
+        <div>
+          <span class="section-tag" data-i18n="gallery_tag">GALEREYA</span>
+          <h2 class="section-title" data-i18n="gallery_title">META IT SCHOOL HAYOTIDAN LAVHALAR</h2>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-arrow" data-carousel="galleryTrack" data-dir="-1">←</button>
+          <button class="carousel-arrow" data-carousel="galleryTrack" data-dir="1">→</button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="gallery-filters reveal">
+        <button class="filter-chip active" data-filter="all" data-i18n="gal_all">Barchasi</button>
+        <button class="filter-chip" data-filter="lessons" data-i18n="gal_lessons">Dars jarayonlari</button>
+        <button class="filter-chip" data-filter="rooms" data-i18n="gal_rooms">Kompyuter xonalari</button>
+        <button class="filter-chip" data-filter="robotics" data-i18n="gal_robotics">Robototexnika</button>
+        <button class="filter-chip" data-filter="events" data-i18n="gal_events">Tadbirlar & Bitiruvchilar</button>
+      </div>
+
+      <div class="carousel-viewport" data-auto="true">
+        <div id="galleryTrack" class="carousel-track gallery-grid-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title" data-i18n="faq_title">KO‘P BERILADIGAN SAVOLLAR</h2>
+      </div>
+
+      <div id="faqList" class="faq-list reveal"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="contact_tag">ALOQA</span>
+        <h2 class="section-title" data-i18n="contact_title">BIZ BILAN BOG‘LANING</h2>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-info-card">
+          <div class="c-row">
+            <span class="c-icon">📞</span>
+            <div>
+              <small data-i18n="c_phone_lbl">Telefon raqam</small>
+              <a href="tel:+998941544488" class="c-val">+998 94 154-44-88</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <span class="c-icon">✈️</span>
+            <div>
+              <small>Telegram kanal</small>
+              <a href="https://t.me/metaitschool" target="_blank" rel="noopener" class="c-val">@metaitschool</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <span class="c-icon">👨‍💼</span>
+            <div>
+              <small data-i18n="c_admin_lbl">Administrator</small>
+              <a href="https://t.me/metaitschool_admin" target="_blank" rel="noopener" class="c-val">@metaitschool_admin</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <span class="c-icon">📸</span>
+            <div>
+              <small>Instagram</small>
+              <a href="https://instagram.com/metaitschool" target="_blank" rel="noopener" class="c-val">@metaitschool</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <span class="c-icon">📍</span>
+            <div>
+              <small data-i18n="c_addr_lbl">Manzil</small>
+              <span class="c-val" data-i18n="c_addr_val">Andijon shahri</span>
+            </div>
+          </div>
+
+          <div class="contact-cta-group">
+            <a href="tel:+998941544488" class="btn btn-primary" data-i18n="btn_call">📞 Qo‘ng‘iroq qilish</a>
+            <a href="https://t.me/metaitschool_admin" target="_blank" rel="noopener" class="btn btn-outline">✈️ Telegram Admin</a>
+          </div>
+        </div>
+
+        <!-- Map Placeholder for Andijon -->
+        <div class="map-card">
+          <iframe
+            title="Andijon shahri xaritasi"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=72.3000%2C40.7500%2C72.3800%2C40.8100&layer=mapnik&marker=40.7821%2C72.3442"
+            loading="lazy"
+          ></iframe>
+          <div class="map-caption">📍 META IT SCHOOL — Andijon shahri</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="logo-circle">
+            <div class="logo-fallback" style="display:flex;">
+              <span class="l-top">META</span>
+              <span class="l-bot">it school</span>
+            </div>
+          </div>
+          <span class="brand-title">META IT SCHOOL</span>
+        </div>
+        <p data-i18n="footer_desc">Andijondagi 7–19 yoshli yoshlar uchun zamonaviy dasturlash, robototexnika va sun’iy intellekt akademiyasi.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav">Sayt bo‘limlari</h4>
+        <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#about" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#courses" data-i18n="nav_courses">Kurslar</a>
+        <a href="#mentors" data-i18n="nav_mentors">Mentorlar</a>
+        <a href="#gallery" data-i18n="nav_gallery">Galereya</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="nav_courses">Kurslar</h4>
+        <a href="#courses">Frontend Development</a>
+        <a href="#courses">Python Programming</a>
+        <a href="#courses">Robototexnika</a>
+        <a href="#courses">Sun’iy intellekt (AI)</a>
+        <a href="#courses">Web Development</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="nav_contact">Aloqa</h4>
+        <a href="tel:+998941544488">📞 +998 94 154-44-88</a>
+        <a href="https://instagram.com/metaitschool" target="_blank" rel="noopener">📸 Instagram</a>
+        <a href="https://t.me/metaitschool" target="_blank" rel="noopener">✈️ Telegram</a>
+        <a href="https://t.me/metaitschool_admin" target="_blank" rel="noopener">💬 Admin</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 META IT SCHOOL — Andijon. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- REGISTRATION & CONSULTATION MODAL -->
+  <div id="registerModal" class="modal-backdrop hidden">
+    <div class="modal-window">
+      <button class="modal-close" data-close="registerModal">✕</button>
+      <div class="modal-head">
+        <span class="section-tag" id="modalBadge">QABUL 2026</span>
+        <h3 id="modalTitle" data-i18n="reg_title">Kursga ro‘yxatdan o‘tish</h3>
+        <p id="modalSubtitle" data-i18n="reg_sub">Ma’lumotlaringizni qoldiring, administratorimiz tez orada bog‘lanadi.</p>
+      </div>
+
+      <form id="registerForm" class="reg-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="f_name">Ism *</label>
+            <input type="text" id="inpName" required placeholder="Ali" />
+          </div>
+          <div class="form-group">
+            <label data-i18n="f_surname">Familiya *</label>
+            <input type="text" id="inpSurname" required placeholder="Valiyev" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="f_age">Yosh (7–19) *</label>
+            <input type="number" id="inpAge" min="6" max="60" required placeholder="14" />
+          </div>
+          <div class="form-group">
+            <label data-i18n="f_course">Kursni tanlang *</label>
+            <select id="inpCourse" required>
+              <option value="Frontend Development">Frontend Development</option>
+              <option value="Python Programming">Python Programming</option>
+              <option value="Robototexnika">Robototexnika</option>
+              <option value="Sun'iy intellekt (AI)">Sun'iy intellekt (AI)</option>
+              <option value="Kompyuter savodxonligi">Kompyuter savodxonligi</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Algoritmik fikrlash">Algoritmik fikrlash</option>
+              <option value="Bepul maslahat">Bepul maslahat</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label data-i18n="f_phone">Telefon raqami *</label>
+          <input type="tel" id="inpPhone" required placeholder="+998 90 123-45-67" />
+        </div>
+
+        <div class="form-group">
+          <label data-i18n="f_parent_phone">Ota-ona telefon raqami *</label>
+          <input type="tel" id="inpParentPhone" required placeholder="+998 91 765-43-21" />
+        </div>
+
+        <div id="formError" class="form-error hidden"></div>
+
+        <button type="submit" class="btn btn-primary btn-full" data-i18n="f_submit">Tasdiqlash va yuborish</button>
+      </form>
+
+      <!-- Validation & Demo Confirmation State -->
+      <div id="formSuccessBox" class="form-success hidden">
+        <div class="success-icon">✅</div>
+        <h4 data-i18n="succ_title">Ma’lumotlar muvaffaqiyatli tekshirildi!</h4>
+        <p id="succDetails"></p>
+        <div class="demo-notice" data-i18n="succ_notice">
+          ℹ️ Eslatma: Sayt hozircha demo (frontend) rejimida ishlamoqda, shu sababli ariza serverga yuborilmadi. Tezkor ro‘yxatdan o‘tish uchun Telegram administratorimizga yozishingiz mumkin:
+        </div>
+        <a href="https://t.me/metaitschool_admin" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+          ✈️ @metaitschool_admin ga o‘tish
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- COURSE / MENTOR DETAILS MODAL -->
+  <div id="detailModal" class="modal-backdrop hidden">
+    <div class="modal-window">
+      <button class="modal-close" data-close="detailModal">✕</button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div id="galleryModal" class="modal-backdrop hidden">
+    <div class="modal-window modal-lightbox">
+      <button class="modal-close" data-close="galleryModal">✕</button>
+      <div id="galleryModalBody"></div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
